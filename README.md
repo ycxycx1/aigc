@@ -1,0 +1,2 @@
+# aigc
+基于ComfyUI与StableDiffusion模型的中国风水墨画生成系统设计与实现
